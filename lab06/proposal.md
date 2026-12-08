@@ -1,7 +1,9 @@
 # Individual Project Proposal
 
 **Student:** Fatih Alkan  **Student ID:** 79731
-**Course:** Machine Learning Systems  **Date:** November 2026
+**Course:** Machine Learning [CYI5SE039CY]  **Date:** December 2026
+
+Submitted version (one page): [AlkanFatih_79731_MachineLearning_IndividualProjectProposal.pdf](AlkanFatih_79731_MachineLearning_IndividualProjectProposal.pdf)
 
 ## Title
 
@@ -45,7 +47,7 @@ Validation: 10 % of the training set, split **by physical track** (all frames of
 
 1. **Baseline / teacher.** A ResNet-style CNN (≈ 2–3 M parameters, ≈ 10 MB in float32) trained with the Lab 6 pipeline (YAML config, MLflow, checkpoints, profiling). Expected to meet the accuracy target but **not** the size target.
 2. **Main optimization – knowledge distillation** (Lab 7): a compact student CNN with ≈ 150–300 k parameters is trained with α · CE + (1 − α) · T² · KL against the teacher (T = 4, α = 0.5 as a starting point), and compared with the same student trained without a teacher.
-3. **Second step – post-training int8 quantization** (Lab 8) of the student, with a calibration set of 500 training images, exported to ONNX. Structured pruning is the fallback if latency is still too high.
+3. **Second step – post-training int8 quantization** (Lab 8) of the student, with a calibration set of 500 training images, exported to ONNX. Lab 7 showed that unstructured sparsity gives no CPU speed-up, so structured (filter) pruning is the fallback if latency is still too high.
 4. **Evaluation.** Accuracy, macro-F1, per-class recall (rare signs), latency p50/p95, size and energy (CodeCarbon) for teacher, plain student, distilled student and quantized student; the final model is served with FastAPI (Lab 9–10).
 
 ## 6. Feasibility and risks
