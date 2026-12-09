@@ -1,0 +1,51 @@
+{
+  "model": "ResNetTeacher (baseline / teacher)",
+  "dataset": {
+    "name": "GTSRB",
+    "test_images": 12630,
+    "fingerprint_sha256": "1e70c7a99ddcc110f6eacb45d4e707c2552aebc9fc098d507eaa59c1f298a2ea"
+  },
+  "quality": {
+    "test_accuracy": 0.9924782264449723,
+    "macro_f1": 0.9883933279874241,
+    "weighted_f1": 0.9924460349439644,
+    "worst_class_recall": 0.8222222222222222,
+    "worst_class": "21 Double curve",
+    "val_accuracy_unseen_tracks": 0.9981859410430839,
+    "test_accuracy_without_8_train_duplicates": 0.9924734590397718,
+    "test_errors": 95
+  },
+  "cost": {
+    "parameters": 2713547,
+    "flops_per_image": 203118080,
+    "state_dict_mb": 10.398773193359375,
+    "onnx_mb": 10.350245475769043,
+    "onnx_max_abs_diff_vs_pytorch": 4.76837158203125e-07,
+    "latency_1_thread_pytorch_ms": {
+      "p50_ms": 4.193583500182285,
+      "p95_ms": 4.7915874501768485,
+      "p99_ms": 5.629391379607113,
+      "mean_ms": 4.206210980022661
+    },
+    "latency_1_thread_onnxruntime_ms": {
+      "p50_ms": 1.7754039999999804,
+      "p95_ms": 1.9778632999987167,
+      "p99_ms": 2.196853920227113,
+      "mean_ms": 1.7711489719949896
+    }
+  },
+  "targets": {
+    "test_accuracy >= 0.97": true,
+    "macro_f1 >= 0.95": true,
+    "worst_class_recall >= 0.85": false,
+    "latency_p95 <= 50 ms (ONNX Runtime, 1 thread)": true,
+    "size <= 5 MB (onnx file)": false
+  },
+  "environment": {
+    "python": "3.11.15",
+    "torch": "2.3.1+cu121",
+    "onnxruntime": "1.18.0",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  }
+}

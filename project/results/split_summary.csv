@@ -1,0 +1,4 @@
+split,images,tracks,classes,min_class_count,max_class_count
+train,34799,1160,43,180,2010
+val,4410,147,43,30,240
+test,12630,0,43,60,750

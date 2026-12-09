@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/parhamzm/German-Traffic-Signs-Dataset-GTSRB",
+  "how": "existing folder",
+  "images": {
+    "train": 39209,
+    "test": 12630
+  },
+  "classes": 43,
+  "train_tracks": 1307,
+  "train_csv_sha256": "4e00ce71e4bdd9fc424d93f81ff82056c6b5cb9bbc48269741e628a134c4712b",
+  "test_csv_sha256": "7d67912235e4570d19fb6bc96e9b227b4d89e4cd2ed47e14b8e8d976e1eb82b1",
+  "dataset_fingerprint_sha256": "1e70c7a99ddcc110f6eacb45d4e707c2552aebc9fc098d507eaa59c1f298a2ea"
+}

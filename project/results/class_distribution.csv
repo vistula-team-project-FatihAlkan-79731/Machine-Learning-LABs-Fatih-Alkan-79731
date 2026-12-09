@@ -1,0 +1,44 @@
+class_id,sign,train,test
+0,Speed limit (20km/h),210,60
+1,Speed limit (30km/h),2220,720
+2,Speed limit (50km/h),2250,750
+3,Speed limit (60km/h),1410,450
+4,Speed limit (70km/h),1980,660
+5,Speed limit (80km/h),1860,630
+6,End of speed limit (80km/h),420,150
+7,Speed limit (100km/h),1440,450
+8,Speed limit (120km/h),1410,450
+9,No passing,1470,480
+10,No passing for vechiles over 3.5 metric tons,2010,660
+11,Right-of-way at the next intersection,1320,420
+12,Priority road,2100,690
+13,Yield,2160,720
+14,Stop,780,270
+15,No vechiles,630,210
+16,Vechiles over 3.5 metric tons prohibited,420,150
+17,No entry,1110,360
+18,General caution,1200,390
+19,Dangerous curve to the left,210,60
+20,Dangerous curve to the right,360,90
+21,Double curve,330,90
+22,Bumpy road,390,120
+23,Slippery road,510,150
+24,Road narrows on the right,270,90
+25,Road work,1500,480
+26,Traffic signals,600,180
+27,Pedestrians,240,60
+28,Children crossing,540,150
+29,Bicycles crossing,270,90
+30,Beware of ice/snow,450,150
+31,Wild animals crossing,780,270
+32,End of all speed and passing limits,240,60
+33,Turn right ahead,689,210
+34,Turn left ahead,420,120
+35,Ahead only,1200,390
+36,Go straight or right,390,120
+37,Go straight or left,210,60
+38,Keep right,2070,690
+39,Keep left,300,90
+40,Roundabout mandatory,360,90
+41,End of no passing,240,60
+42,End of no passing by vechiles over 3.5 metric tons,240,90

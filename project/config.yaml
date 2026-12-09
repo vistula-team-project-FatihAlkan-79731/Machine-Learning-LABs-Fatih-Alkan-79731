@@ -1,0 +1,53 @@
+# Individual project: real-time traffic-sign recognition (GTSRB).
+# Single configuration of the data pipeline, the baseline model and the evaluation.
+project: gtsrb-traffic-sign-recognition
+seed: 42
+
+data:
+  root: data/gtsrb                 # relative to the repository root, not tracked by git
+  # official GTSRB images in the "Train/ Test/ Train.csv Test.csv" layout; ingest.py clones
+  # this public mirror when the folder does not exist yet
+  mirror: https://github.com/parhamzm/German-Traffic-Signs-Dataset-GTSRB
+  cache: data/gtsrb_cache          # preprocessed uint8 arrays
+  num_classes: 43
+  image_size: 32                   # square input after ROI crop + resize
+  roi_crop: true                   # crop the annotated sign region before resizing
+  val_fraction: 0.10               # of the physical sign tracks of every class
+
+validation:
+  min_side_px: 15
+  max_side_px: 250
+  expected_train: 39209
+  expected_test: 12630
+
+model:
+  name: ResNetTeacher
+  widths: [32, 64, 128, 256]
+  blocks: [1, 1, 2, 2]
+
+training:
+  epochs: 12
+  batch_size: 128
+  optimizer: adamw
+  lr: 0.002
+  weight_decay: 0.0005
+  scheduler: onecycle
+  label_smoothing: 0.1
+  augment:
+    rotate_deg: 10
+    scale: 0.10
+    translate: 0.08
+    brightness: 0.25
+    contrast: 0.25
+
+evaluation:
+  latency_threads: 1               # proposal: single CPU thread, edge-like
+  latency_warmup: 20
+  latency_runs: 500
+
+targets:                           # from the approved proposal
+  test_accuracy: 0.97
+  macro_f1: 0.95
+  worst_class_recall: 0.85
+  latency_p95_ms: 50
+  size_mb: 5

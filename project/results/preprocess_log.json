@@ -1,0 +1,26 @@
+{
+  "image_size": 32,
+  "roi_crop": true,
+  "split": "by physical track, per class",
+  "val_fraction_of_tracks": 0.1,
+  "seed": 42,
+  "tracks_shared_between_train_and_val": 0,
+  "train_mean_rgb": [
+    0.3562,
+    0.3172,
+    0.3342
+  ],
+  "train_std_rgb": [
+    0.2707,
+    0.2548,
+    0.2643
+  ],
+  "array_sha256": {
+    "x_train": "ef4b1f1cac9a5578a669c66e8fb97fc3bbc8321884ae1f45bf484cd605a0b207",
+    "y_train": "98c6cb054b20c699f3d0fb679221e7e9fbfd4d1232fe6e400773c13eb9b7f13c",
+    "x_val": "ac0192073e0b024cd68edf086f4dff7ca279b450cd9a5d5209017214b5a88232",
+    "y_val": "46680df60b88af40f6a96b3182ddf71a9da941903c884293b1fbf41d301251e6",
+    "x_test": "ee1bc09cbaebef092d7c6df50c11bc7564314500d27aed77f70c52289a341b5f",
+    "y_test": "b0a244769364bd6a5c3b6c25efee2833ea20a46d7fdcaa19f1f34a2117a94d93"
+  }
+}
