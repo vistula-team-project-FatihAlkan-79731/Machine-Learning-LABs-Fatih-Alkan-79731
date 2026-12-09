@@ -1,0 +1,4 @@
+model,params,size_bytes,test_acc,train_time_s
+baseline,997434,3992888,0.92070,243.68473
+pruned,476474,1909048,0.92490,29.42990
+distilled,103750,418488,0.90560,86.99039

@@ -1,0 +1,15 @@
+calibration_set,tensor,scale,representable_range
+500 random training images,conv1_input_scale_0,0.0222951,5.68525
+500 random training images,_scale_0,0.0481824,12.2865
+500 images of one class (Trouser),conv1_input_scale_0,0.0222951,5.68525
+500 images of one class (Trouser),_scale_0,0.0570638,14.5513
+500 Gaussian-noise images,conv1_input_scale_0,0.0642633,16.3871
+500 Gaussian-noise images,_scale_0,0.0537341,13.7022
+500 all-black images,conv1_input_scale_0,0.00637951,1.62678
+500 all-black images,_scale_0,0.011726,2.99012
+10 random training images,conv1_input_scale_0,0.0222951,5.68525
+10 random training images,_scale_0,0.0480446,12.2514
+500 training images at 30 % brightness,conv1_input_scale_0,0.00668853,1.70558
+500 training images at 30 % brightness,_scale_0,0.0203847,5.1981
+"500 training images, not normalised",conv1_input_scale_0,0.00787017,2.00689
+"500 training images, not normalised",_scale_0,0.0182451,4.6525

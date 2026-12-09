@@ -1,0 +1,8 @@
+calibration_set,n_images,input_min,input_max,test_acc,drop_vs_fp32_pp
+500 random training images,500,-0.8102,2.0227,0.9192,0.1500
+500 images of one class (Trouser),500,-0.8102,2.0227,0.9190,0.1700
+500 Gaussian-noise images,500,-4.5905,4.6291,0.9200,0.0700
+500 all-black images,500,-0.8102,-0.8102,0.8507,7.0000
+10 random training images,10,-0.8102,2.0227,0.9198,0.0900
+500 training images at 30 % brightness,500,-0.8102,0.0397,0.8623,5.8400
+"500 training images, not normalised",500,0.0000,1.0000,0.7104,21.0300

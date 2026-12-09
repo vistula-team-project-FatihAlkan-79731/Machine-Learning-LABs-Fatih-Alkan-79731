@@ -1,0 +1,4 @@
+model,onnx_file_bytes,opset,max_abs_diff,mean_abs_diff,within_1e-4,same_prediction_rate,test_acc_pytorch,test_acc_onnxruntime,pytorch_b1_ms,onnxruntime_b1_ms,pytorch_b256_ms,onnxruntime_b256_ms,threads,onnxruntime_version,ort_speedup_b1,ort_speedup_b256
+baseline,3991569,17,7.62939e-06,6.49572e-07,True,1,0.9207,0.9207,0.570488,0.186254,44.4326,17.6036,2,1.18.0,3.06295,2.52406
+pruned,1907722,17,5.72205e-06,5.42904e-07,True,1,0.9249,0.9249,0.23886,0.073583,20.7046,6.00881,2,1.18.0,3.24613,3.44571
+distilled,417506,17,9.53674e-06,1.00709e-06,True,1,0.9056,0.9056,0.177149,0.0623535,20.876,4.97822,2,1.18.0,2.84104,4.19347

@@ -1,0 +1,59 @@
+backend: fbgemm
+
+
+
+
+def forward(self, x):
+    conv1_input_scale_0 = self.conv1_input_scale_0
+    conv1_input_zero_point_0 = self.conv1_input_zero_point_0
+    quantize_per_tensor = torch.quantize_per_tensor(x, conv1_input_scale_0, conv1_input_zero_point_0, torch.quint8);  x = conv1_input_scale_0 = conv1_input_zero_point_0 = None
+    conv1 = self.conv1(quantize_per_tensor);  quantize_per_tensor = None
+    pool = self.pool(conv1);  conv1 = None
+    conv2 = self.conv2(pool);  pool = None
+    pool_1 = self.pool(conv2);  conv2 = None
+    conv3 = self.conv3(pool_1);  pool_1 = None
+    dequantize_5 = conv3.dequantize();  conv3 = None
+    flatten = dequantize_5.flatten(1);  dequantize_5 = None
+    _scale_0 = self._scale_0
+    _zero_point_0 = self._zero_point_0
+    quantize_per_tensor_6 = torch.quantize_per_tensor(flatten, _scale_0, _zero_point_0, torch.quint8);  flatten = _scale_0 = _zero_point_0 = None
+    fc1 = self.fc1(quantize_per_tensor_6);  quantize_per_tensor_6 = None
+    drop = self.drop(fc1);  fc1 = None
+    fc2 = self.fc2(drop);  drop = None
+    dequantize_9 = fc2.dequantize();  fc2 = None
+    return dequantize_9
+    
+
+GraphModule(
+  (conv1): QuantizedConvReLU2d(1, 32, kernel_size=(3, 3), stride=(1, 1), scale=0.01892838068306446, zero_point=0, padding=(1, 1))
+  (pool): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (conv2): QuantizedConvReLU2d(32, 64, kernel_size=(3, 3), stride=(1, 1), scale=0.038157135248184204, zero_point=0, padding=(1, 1))
+  (conv3): QuantizedConvReLU2d(64, 128, kernel_size=(3, 3), stride=(1, 1), scale=0.04818243533372879, zero_point=0, padding=(1, 1))
+  (fc1): QuantizedLinearReLU(in_features=6272, out_features=144, scale=0.20455966889858246, zero_point=0, qscheme=torch.per_channel_affine)
+  (drop): QuantizedDropout(p=0.3, inplace=False)
+  (fc2): QuantizedLinear(in_features=144, out_features=10, scale=0.5471195578575134, zero_point=67, qscheme=torch.per_channel_affine)
+)
+
+
+
+def forward(self, x):
+    conv1_input_scale_0 = self.conv1_input_scale_0
+    conv1_input_zero_point_0 = self.conv1_input_zero_point_0
+    quantize_per_tensor = torch.quantize_per_tensor(x, conv1_input_scale_0, conv1_input_zero_point_0, torch.quint8);  x = conv1_input_scale_0 = conv1_input_zero_point_0 = None
+    conv1 = self.conv1(quantize_per_tensor);  quantize_per_tensor = None
+    pool = self.pool(conv1);  conv1 = None
+    conv2 = self.conv2(pool);  pool = None
+    pool_1 = self.pool(conv2);  conv2 = None
+    conv3 = self.conv3(pool_1);  pool_1 = None
+    dequantize_5 = conv3.dequantize();  conv3 = None
+    flatten = dequantize_5.flatten(1);  dequantize_5 = None
+    _scale_0 = self._scale_0
+    _zero_point_0 = self._zero_point_0
+    quantize_per_tensor_6 = torch.quantize_per_tensor(flatten, _scale_0, _zero_point_0, torch.quint8);  flatten = _scale_0 = _zero_point_0 = None
+    fc1 = self.fc1(quantize_per_tensor_6);  quantize_per_tensor_6 = None
+    drop = self.drop(fc1);  fc1 = None
+    fc2 = self.fc2(drop);  drop = None
+    dequantize_9 = fc2.dequantize();  fc2 = None
+    return dequantize_9
+    
+# To see more debug info, please use `graph_module.print_readable()`

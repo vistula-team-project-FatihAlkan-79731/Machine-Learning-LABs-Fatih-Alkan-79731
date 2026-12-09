@@ -1,0 +1,3 @@
+model,backend,test_acc,size_bytes,latency_b1_ms,latency_b256_ms,threads,size_MB,speedup_b1,speedup_b256
+baseline fp32,-,0.9207,3992888,0.5517,45.255,2,3.8079,1,1
+dynamic quant (int8 Linear),fbgemm,0.9203,1280556,0.52517,44.028,2,1.2212,1.0505,1.0279

@@ -1,0 +1,25 @@
+backend: fbgemm (machine: x86_64, x86_64)
+
+fp32 model:
+BigCNN(
+  (conv1): Conv2d(1, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (conv2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (conv3): Conv2d(64, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (pool): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (act): ReLU()
+  (drop): Dropout(p=0.3, inplace=False)
+  (fc1): Linear(in_features=6272, out_features=144, bias=True)
+  (fc2): Linear(in_features=144, out_features=10, bias=True)
+)
+
+dynamically quantized model:
+BigCNN(
+  (conv1): Conv2d(1, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (conv2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (conv3): Conv2d(64, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (pool): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (act): ReLU()
+  (drop): Dropout(p=0.3, inplace=False)
+  (fc1): DynamicQuantizedLinear(in_features=6272, out_features=144, dtype=torch.qint8, qscheme=torch.per_tensor_affine)
+  (fc2): DynamicQuantizedLinear(in_features=144, out_features=10, dtype=torch.qint8, qscheme=torch.per_tensor_affine)
+)

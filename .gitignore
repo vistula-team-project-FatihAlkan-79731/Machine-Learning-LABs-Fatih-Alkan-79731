@@ -28,3 +28,12 @@ lab06/checkpoints/
 
 # lab 7 trained weights
 lab07/models/
+
+# lab 8 trained and exported models
+lab08/models/
+
+# project: exported ONNX models (the trained .pt baseline is committed)
+project/models/*.onnx
+
+# lab 9 trained CNN and ONNX export
+lab09/models/

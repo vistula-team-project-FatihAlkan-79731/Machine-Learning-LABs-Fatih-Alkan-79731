@@ -1,0 +1,8 @@
+bits,granularity,test_acc
+32,fp32 (reference),0.9207
+8,per-tensor,0.9206
+8,per-channel,0.9203
+4,per-tensor,0.9145
+4,per-channel,0.9160
+2,per-tensor,0.0996
+2,per-channel,0.2185

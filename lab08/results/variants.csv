@@ -1,0 +1,9 @@
+variant,precision,params,test_acc,size_bytes,latency_b1_ms,latency_b256_ms,runtime,size_MB,compression_vs_baseline,speedup_b1,speedup_b256,acc_change_pp,backend,threads
+baseline,fp32,997434,0.9207,3992888,0.57068,46.087,PyTorch 2.3.1+cu121,3.8079,1,1,1,0,fbgemm,2
+pruned,fp32,476474,0.9249,1909048,0.30449,20.34,PyTorch 2.3.1+cu121,1.8206,2.0916,1.8742,2.2658,0.42,fbgemm,2
+distilled,fp32,103750,0.9056,418488,0.20326,20.404,PyTorch 2.3.1+cu121,0.3991,9.5412,2.8076,2.2587,-1.51,fbgemm,2
+dynamic quant,int8 Linear,997434,0.9203,1280556,0.59077,46.721,PyTorch 2.3.1+cu121,1.2212,3.1181,0.96598,0.98643,-0.04,fbgemm,2
+static quant,int8,997434,0.9192,1014448,0.31908,18.271,PyTorch 2.3.1+cu121,0.96745,3.936,1.7885,2.5224,-0.15,fbgemm,2
+pruned + quant,int8,476474,0.9251,491376,0.30409,15.764,PyTorch 2.3.1+cu121,0.46861,8.1259,1.8766,2.9236,0.44,fbgemm,2
+distilled + quant,int8,103750,0.9057,116528,0.24216,14.242,PyTorch 2.3.1+cu121,0.11113,34.265,2.3566,3.2359,-1.5,fbgemm,2
+"distilled + quant (ONNX Runtime, extra)",int8 (QDQ),103750,0.906,117324,0.063252,7.5134,ONNX Runtime 1.18.0,0.11189,34.033,9.0223,6.1339,-1.47,fbgemm,2
