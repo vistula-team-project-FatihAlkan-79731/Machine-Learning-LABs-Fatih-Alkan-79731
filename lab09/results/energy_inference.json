@@ -1,0 +1,15 @@
+{
+  "run": "inference",
+  "images_processed": 10000,
+  "duration_s": 1.6455847600000197,
+  "energy_kwh": 1.5293144567601885e-05,
+  "cpu_energy_kwh": 1.3949874374601577e-05,
+  "ram_energy_kwh": 1.3432701930003076e-06,
+  "emissions_kg_co2eq": 9.684047348253406e-06,
+  "cpu_power_w": 30.5,
+  "ram_power_w": 2.9383792877197266,
+  "carbon_intensity_g_per_kwh": 633.228,
+  "country": "Poland",
+  "codecarbon_cpu_mode": "constant",
+  "cpu_model_seen_by_codecarbon": "Intel(R) Xeon(R) Processor @ 2.10GHz"
+}

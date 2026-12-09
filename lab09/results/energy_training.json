@@ -1,0 +1,19 @@
+{
+  "run": "training",
+  "epochs": 5,
+  "images_processed": 275000,
+  "duration_s": 32.482979431999865,
+  "energy_kwh": 0.00030171240419567166,
+  "cpu_energy_kwh": 0.0002752056469851069,
+  "ram_energy_kwh": 2.6506757210564724e-05,
+  "emissions_kg_co2eq": 0.00019105274228401676,
+  "cpu_power_w": 30.5,
+  "ram_power_w": 2.9383792877197266,
+  "carbon_intensity_g_per_kwh": 633.228,
+  "country": "Poland",
+  "tracking_mode": "machine",
+  "cpu_model_seen_by_codecarbon": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "test_accuracy": 0.8962000012397766,
+  "onnx_max_abs_diff_vs_pytorch": 7.62939453125e-06,
+  "onnx_within_1e-4": true
+}

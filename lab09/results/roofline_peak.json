@@ -1,0 +1,14 @@
+{
+  "cpu": "Intel Xeon 5th Gen Scalable (Emerald Rapids), KVM guest",
+  "cores": 2,
+  "base_ghz": 2.1,
+  "turbo_ghz": 3.9,
+  "fp32_flops_per_cycle_per_core": 64,
+  "memory_gbs_socket": 358.4,
+  "fp32_gflops_base": 268.8,
+  "fp32_gflops_turbo": 499.2,
+  "ridge_point_flop_per_byte": 0.7500000000000001,
+  "measured_best_matmul_gflops": 275.5050180782702,
+  "measured_dram_add_gbs": 26.420619731368433,
+  "measured_best_add_gbs": 160.516800612323
+}

@@ -58,6 +58,9 @@ lab01/
 | 05 | Frameworks and automatic differentiation | [lab05](lab05/) |
 | 06 | Training pipelines and project proposal | [lab06](lab06/) |
 | 07 | Compression: pruning and distillation | [lab07](lab07/) |
+| 08 | Quantization and export | [lab08](lab08/) |
+| 09 | Benchmarking and acceleration concepts | [lab09](lab09/) |
+| – | Individual project: real-time traffic-sign recognition (GTSRB) | [project](project/) |
 
 ## Reproducibility
 

@@ -1,0 +1,6 @@
+n,p50_ms,achieved_gflops,arith_intensity_flop_per_byte,fraction_of_peak_base,fraction_of_peak_turbo,roofline_class
+128,0.027294,153.67,21.333,0.57168,0.30783,compute-bound
+256,0.12543,267.51,42.667,0.9952,0.53588,compute-bound
+512,1.0466,256.48,85.333,0.95416,0.51378,compute-bound
+1024,7.7947,275.51,170.67,1.0249,0.55189,compute-bound
+2048,63.464,270.7,341.33,1.0071,0.54227,compute-bound
